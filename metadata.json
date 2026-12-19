@@ -1,0 +1,6 @@
+{
+  "name": "Karz Kavach (Loan Shield)",
+  "description": "Upload or capture a loan agreement, EMI schedule, or lending-app screenshot to extract key loan terms, fees, and penalty clauses into structured JSON and a clear table.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
